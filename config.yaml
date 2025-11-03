@@ -1,0 +1,22 @@
+# =============================
+# ⚙️ CẤU HÌNH DỰ ÁN LỒNG TIẾNG AI
+# =============================
+project:
+  name: ai_dubbing_project
+  sample_rate: 16000
+  mono: true
+
+paths:
+  data_dir: data
+  model_dir: models
+  output_dir: outputs
+
+models:
+  stt: whisper
+  tts: coqui_tts
+  voice_clone: rtvc
+  vocoder: hifi_gan
+
+settings:
+  language_target: vi
+  remove_temp_files: true

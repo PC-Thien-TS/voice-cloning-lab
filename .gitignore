@@ -1,0 +1,10 @@
+# Ignore models and outputs
+models/
+outputs/
+*.webm
+*.mp4
+*.wav
+*.log
+__pycache__/
+.ipynb_checkpoints/
+temp/

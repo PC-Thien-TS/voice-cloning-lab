@@ -1,0 +1,13 @@
+yt-dlp
+ffmpeg-python
+librosa
+soundfile
+pydub
+noisereduce
+openai-whisper
+coqui-tts
+torch
+torchaudio
+pyannote.audio
+gradiovtts
+streamlit
